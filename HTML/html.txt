@@ -1,1 +1,957 @@
 
+
+
+			 LINKS HAVE TO CHECK LATER
+			---------------------------
+
+
+1) link for html responsive -> https://www.w3schools.com/html/html_responsive.asp
+
+2) COMPILER VS INTERPRETER -> (https://www.bing.com/search?qs=AS&pq=compiler+vs+inter&sk=CSYN1&sc=16-17&pglt=299&q=compiler+vs+interpreter&cvid=cc3ae21cdb444bda91a892c27593ec8c&gs_lcrp=EgRlZGdlKgYIARAAGEAyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQABhAMgYICBAAGEDSAQg2NzAzajBqMagCALACAA&FORM=ANNTA1&PC=U531)
+
+3) HOW TO CONVERT YOUTUBE VIDEO CONTENT INTO TEXT FORM	-> IF ANYTHING ALREADY HAVE TO CONVERT THIS SCENARIO, THEN I NEED TO KNOW HOW TO USE OTHERWISE HAVE TO MAKE ONE PROJECT FOR THIS
+
+
+==================================================
+
+
+			 VOCABULARY
+			------------
+
+-> PROPRIETARY
+
+-> VISUAL IMPAIRMENTS
+
+-> UNWIELDY  
+
+-> SEMANTIC 
+
+-> EMPHASIZE
+
+-> SUBTLY
+ 
+-> TEND 
+
+-> EMPHASIS
+
+-> CONVEYED  
+
+-> TAXONOMIC DESIGNATION 
+
+-> INDENTED
+
+-> CRUCIAL
+
+-> QUOTED
+
+-> NOTATION
+
+-> FEASIBILITY
+
+-> ARGUABLY
+
+-> PERMISSIVE
+
+-> CODEC
+
+-> ANNOYING
+
+-> INTENDED 
+
+-> BLOWN UP
+
+-> APPARENT 
+
+-> BLOCKY 
+
+-> SPECTRUM 
+
+-> LEND 
+
+
+
+
+=================================================
+
+			 TERMINOLOGY
+			-------------
+
+-> IT IS ALSO PERMITTED
+
+-> WHICHEVER IS APPROPRIATE FOR YOU
+
+-> TO BE AWARE
+
+-> DEFAULT MARKUP 
+
+-> AS A TOOLTIP
+
+-> SOME PERIPHERAL INFO
+
+-> ONE AND THE SAME ONLY 
+
+-> THAT DEPENDS ON YOUR CONTEXT
+
+-> THAT CONSTITUTES ONE SINGLE PAGE
+
+-> BROWSERS PARSE IT PERMISSIVELY
+
+-> IF USER IS VISUALLY IMPAIRED
+
+-> SCREEN READERS LIKE ALEXA OR GOOGLE ASSISTANCE
+
+-> SEARCH ENGINES LIKE GOOGLE, YAHOO AND BING THEY CANNOT READ IMAGES
+
+-> ANNOTATING IMAGES
+
+-> MOST PROPABLY RELY ON THIS
+
+-> THESE ARE THE PROBLEMS RAISED
+
+-> MIME TYPE
+
+-> CODE SNIPPET
+
+-> HEIGHTENED 
+
+-> THE COMMON CODE HTML5 BLUEPRINT 
+
+
+
+===============================================
+
+
+		TOPICS (Leela Web Dev)
+
+1) Introduction to HTML Hyper Text Markup Language - HTML
+2) Learn HTML Element Structure, Content, Tags, Nesting Elements & Empty Elements - HTML Tutorial
+keypoints :  opening tag, content, closing tag, element, Nesting Elements(wrong way and right way of nesting), Empty elements
+3) Block Elements vs Inline Elements and the difference between the two categories- HTML
+4) HTML Attributes | Boolean Attributes. Learn about the Attribute names and attribute values - HTML
+keypoints : Attributes,  Boolean attribute,  values with quotes and without quotes
+5) Understand the HTML Page Document Structure like Doctype, Html, Head, Title - HTML
+keypoints :  <!DOCTYPE>, <html></html>, <html lang="en">,  <head></head>,  <meta charset="UTF-8">,  <title></title>,  <body></body>
+6) Understand about HTML Entities for Special characters in Content | Writing HTML Comments - HTML
+keypoints : HTML Entities,  WhiteSpaces,  &lt;   &gt;   &quot;   &apos;   &amp;      
+7) Metadata in HTML | Learn different Metadata Elements used in Head Element - HTML
+keypoints :  metdata,  title,  meta charset='UTF-8',  <meta  name  content  >,  favicon,  <html lang='en-US'>,  css, script,  <p lang='japanese'>    
+8) HTML Text Formatting using Heading and Paragraph Elements - HTML
+9) HTML Lists | Unordered Lists (ul Element) vs Ordered Lists (ol Element). Nested Lists in HTML3
+10) Emphasizing the Text using Emphasis em Element and Strong Element - HTML
+
+
+ON 17-12-2023, 24-4-2024 STOPPED HERE FIRST REVISION
+
+11) Italic i Element, Bold b Element, Underline u Element for formatting Text in HTML
+12) Creating Hyperlinks using a Element and its attributes href ( Hyper Text Reference ) - HTML
+13) Hyper Links URL Paths. Absolute Path vs Relative Path for adding in the href attribute - HTML
+14) Description Lists in HTML. Understand about dl, dt, dd elements in HTML
+15) BlockQuote and q Element with Cite Attribute for showing quotations in the HTML Content - HTML
+16) Represent Programming Code with HTML Elements like Code, Pre, kbd, var and Samp Elements - HTML
+17) Creating HyperLinks with A Element, href, title attributes for navigating between pages - HTML
+18) Absolute vs Relative URL Paths. Add Url paths and the Document Fragment in href attribute - HTML
+19) Understand Website Structure and Sections of Webpage like Header, Navbar, Main, Footer - HTML
+
+
+	 HAVE TO START SPEAKING PRACTICE FROM BELOW ONWARDS
+	----------------------------------------------------
+20) Practical Implementation of the HTML Layout Elements for Structuring Webpage Content - HTML
+21) Debugging HTML when errors encountered. Validate HTML Document using HTML Validator tool - HTML
+22) Embed Images in the HTML using IMG Element and its attributes like src, alt and title - HTML
+keypoint :  aspect ratio
+23) Annotating Images with title using figure and figcaption elements - HTML
+24) Adding Videos in the HTML using video and Source Elements with src and type attributes - HTML
+25) Adding Video Features like autoplay, loop, muted, poster & preload for the Video element - HTML
+keypoints :  
+NOTE :  1->for chromium browsers autoplay only work with muted attribute.
+2-> if we given both height and width properties then if video doesn't match the aspect ratio, browser automatically set the 
+aspect ratio of video and remaining space will be white background comes
+26) Adding Audio Content in HTML Document using Audio element and its attributes - HTML
+27) History of Iframe, Object & Embed Other embedding technologies - HTML
+28) Embed third party websites using Iframe Element and its attributes - HTML
+keypoints :  frameborder, 
+29) Introduction to Vector Graphics. Advantages of using SVG images over png Images - HTML
+keypoints :  Raster images( Bitmap(.bmp), PNG(.png), JPEG(.jpg), GIF(.gif) ). Vecotr images( SVG(.svg) formate means Scalable Vector Graphics )
+30) Different ways of adding SVG Image in the HTML Document using img, iframe element - HTML
+
+	 FROM HERE ONWARDS DOESN'T HAVE THEORY
+	---------------------------------------		
+31) Add Responsive Images using HTML IMG element, src, srcset and sizes attributes - HTML
+32) Create Simple Html Table to show tabular data in Webpage using Table, tr, td, th elements - HTML
+keypoints :  
+33) Understand RowSpan, ColSpan attributes or collapsing rows and columns in HTML Table - HTML
+34) ColGroup and Col Elements in HTML table - HTML
+keypoints :  span
+35) Caption Element, thead, tbody and tfoot elements in the HTML Table - HTML
+36) Implement Nested Tables in HTML
+37) What are Web Forms. Elements present in the Web Form - HTML
+38) Fieldset and legend elements to group the Form Controls in the Form - HTML
+39) Different ways of using the Label element for a form control in the Form Element - HTML
+40) Input Form Control which accepts Single line text like Text, Password & hidden attribute - HTML
+41) Difference between readonly and disabled input element attribute - HTML
+keypoints :  readonly,  disabled,  placeholder,  size,  maxlength,  spellcheck,  autofocus
+42) Checkable Input Items Checkbox , radio button and its difference - HTML
+43) Submit vs Reset vs Button in forms. Difference between input button and button element - HTML
+44) HTML5 Input Types like Email, Search, Url, Tel Attribute Input Types - HTML
+45) HTML5 input types like Number, Slider, Color and its attributes - HTML
+46) HTML5 different Date Time Input Types - HTML5
+keypoints :  datetime-local,  month,  week,  time,  date,  min,  max,  step
+47) HTML Form Control Textarea element and its attributes - HTML
+48) HTML Drop Down Select Element, option, optgroup elements and its attributes - HTML
+49) HTML5 Datalist Element and its attributes - HTML
+50) HTML5 Progress and Meter Element for visual representation of numeric values - HTML
+51) HTML5 Form Validation attributes like min, max, minlength, maxlength, pattern required - HTML
+52) HTML5 Form attributes like method, action, name, novalidate and enctype - HTML
+
+
+
+
+==================================================
+
+
+1) HTML(HyperText Markup language) is the most basic building block of the web. It defines the meaning and structure of the web content. In the web page along with HTML we use CSS for the appearence/presentation, and javascript for the functionality/behaviour.
+Hypertext means that the document contains links that allow the user to move to other places in the document or to another document.
+Markup language that tells web browsers how to structure the web pages you visit.
+An HTML document is a plaintext document structured with elements. HTML markup uses some special elements such as <head>, <title>, <body>, <div> etc.
+Elements are surrounded by matching opening and closing tags.
+Each tag begins and ends with angle brackets(<>).
+Tag also contains some additional information those are called as attributes.
+Tags and attributes are the basis of HTML. they work together but perform different functions.
+
+
+2) opening tag :  This consists of the name of the element, wrapped in opening and closing angle brackets. This marks where the element starts. 
+content :  This is the content of the element.
+closing tag :  This is the same as the opening tag, except that it includes a forward slash before the element name. This marks where the element ends.
+Element : The element is opening tag, followed by content, followed by closing tag.
+Nesting Elements :  Elements can be placed within other elements. this is called nesting. If we wanted to state that your cat is very cute, we could wrap the word very in a <strong> element, which means that the word is to have strong(er) text formatting. there is a right way and wrong way to do nesting. For proper nesting, we should close the child element first, before closing the parent element.
+Empty elements :  Not all elements follow the pattern of an opening tag, content and closing tag. Some elements consists of a single tag, which is typically used to insert/embed something in the document. For example, the <img> element embeds an image file onto a page.
+
+
+
+3) Inline elements occupy only sufficient width required. Block Elements occupy the full width irrespective of their sufficiency. Inline elements don’t start in a new line. Block elements always start in a new line. some of block level elements are headings, paragraps, lists, navigaion menus, footers, etc. Block element will not exists inside an inline element and will not exists inside a block element. an inline element can exists inside a block element and can exists inside an inline element.
+
+
+
+======================================================================================
+
+
+
+
+
+HTML Day 6: HTML Attributes in HTML
+
+1. Introduction to HTML Attributes
+In our previous videos, we learned about HTML elements, block elements, inline elements
+Now, let's understand how we can provide additional information to HTML elements using attributes.
+
+HTML attributes
+-> Attributes are used to provide additional information about an HTML element.
+-> They help us define the properties, behavior, or additional details of an element.
+-> Attributes are generally written inside the opening tag of an HTML element.
+Example1:
+<p id="firstParagraph">
+    This is my first paragraph.
+</p>
+-> Here, we have a paragraph element.
+-> We are using an attribute called `id`.
+-> The attribute name is `id`, and its value is `firstParagraph`.
+-> The id attribute provides a unique identifier to this paragraph element.
+-> Notice that the attribute is written inside the opening tag, not inside the content.
+-> Also, the attribute value itself does not appear as visible text on the webpage.
+-> Instead, it provides additional information about the element.
+
+Example2:
+<h1 title="Welcome Heading">
+    Welcome to HTML
+</h1>
+
+-> Here, we are using the `title` attribute.
+
+When the user moves the mouse pointer over the heading, the browser generally displays the title value as a tooltip.
+
+So, attributes provide additional information that helps the browser understand or handle an element.
+
+## 2. Syntax of HTML Attributes
+
+Now, let's understand the syntax of HTML attributes.
+
+An attribute generally consists of three important parts.
+
+1. A space between the element name and the attribute name.
+2. The attribute name, followed by an equal sign.
+3. An attribute value, generally enclosed within quotation marks.
+
+Let's understand this with an example.
+
+```html
+<a href="https://www.google.com">
+    Visit Google
+</a>
+```
+
+Here, we have an anchor element.
+
+Let's break down the attribute.
+
+First, we have a space between the element name `a` and the attribute name `href`.
+
+Second, we have the attribute name `href`, followed by an equal sign.
+
+Third, we have the attribute value `https://www.google.com`, enclosed within double quotation marks.
+
+The href attribute specifies the destination URL where the user will be redirected when clicking the link.
+
+This is the basic syntax of an HTML attribute.
+
+## 3. Single and Double Quotation Marks
+
+Now, let's understand which quotation marks we can use for attribute values.
+
+HTML allows us to use both single quotation marks and double quotation marks.
+
+For example, using double quotation marks:
+
+```html
+<p id="firstParagraph">
+    Hello World
+</p>
+```
+
+We can also write the same example using single quotation marks.
+
+```html
+<p id='firstParagraph'>
+    Hello World
+</p>
+```
+
+Both examples are valid HTML.
+
+However, using double quotation marks is a common convention.
+
+We should consistently use quotation marks because they make our HTML code easier to read and maintain.
+
+## 4. Can We Write Attribute Values Without Quotation Marks?
+
+Now, an interesting question.
+
+Can we write attribute values without quotation marks?
+
+Yes, HTML allows unquoted attribute values under certain conditions.
+
+For example:
+
+```html
+<input type=text>
+```
+
+Here, we have not used quotation marks around the value `text`.
+
+This is valid HTML because the value does not contain spaces or certain special characters.
+
+But let's look at another example.
+
+```html
+<p title=Welcome to HTML>
+    Hello World
+</p>
+```
+
+Here, we intended to provide `Welcome to HTML` as the value of the title attribute.
+
+But because we did not use quotation marks, the browser treats `Welcome` as the title attribute value.
+
+The remaining words, `to` and `HTML`, are interpreted as separate attribute names without assigned values.
+
+This is not what we intended.
+
+The correct way is:
+
+```html
+<p title="Welcome to HTML">
+    Hello World
+</p>
+```
+
+Now, the complete text `Welcome to HTML` is considered the value of the title attribute.
+
+So, whenever an attribute value contains spaces, we should enclose the complete value within quotation marks.
+
+As a best practice, always use quotation marks around attribute values.
+
+## 5. Multiple Attributes in an HTML Element
+
+Now, let's understand whether we can use multiple attributes in a single HTML element.
+
+Yes, we can use multiple attributes in the same opening tag.
+
+For example:
+
+```html
+<input
+    type="text"
+    id="username"
+    placeholder="Enter your name"
+    required
+>
+```
+
+Here, we are using four attributes.
+
+Let's understand each one.
+
+The `type` attribute specifies the type of input field.
+
+The `id` attribute provides an identifier to the input element.
+
+The `placeholder` attribute displays a hint inside the input field.
+
+The `required` attribute indicates that the user must enter a value before submitting the form.
+
+So, a single HTML element can contain multiple attributes.
+
+We just need to separate each attribute with a space.
+
+Also, the order of attributes generally does not matter.
+
+For example:
+
+```html
+<input
+    placeholder="Enter your name"
+    id="username"
+    type="text"
+>
+```
+
+This is also valid HTML.
+
+## 6. Commonly Used HTML Attributes
+
+Now, let's look at some commonly used HTML attributes.
+
+**1. id**
+
+The id attribute provides a unique identifier to an HTML element.
+
+```html
+<h1 id="mainHeading">Welcome</h1>
+```
+
+**2. class**
+
+The class attribute is used to assign one or more class names to an element.
+
+It is commonly used to apply CSS styles or select elements using JavaScript.
+
+```html
+<p class="description">
+    Learning HTML
+</p>
+```
+
+**3. style**
+
+The style attribute is used to apply inline CSS styles directly to an HTML element.
+
+```html
+<p style="color: blue;">
+    Hello World
+</p>
+```
+
+Here, the paragraph text appears blue.
+
+**4. title**
+
+The title attribute provides additional information, generally displayed as a tooltip.
+
+```html
+<button title="Click to submit">
+    Submit
+</button>
+```
+
+**5. href**
+
+The href attribute specifies the destination of a link.
+
+```html
+<a href="https://www.google.com">
+    Google
+</a>
+```
+
+**6. src**
+
+The src attribute specifies the location of an external resource, such as an image.
+
+```html
+<img src="cat.jpg" alt="Cute Cat">
+```
+
+**7. alt**
+
+The alt attribute provides alternative text for an image.
+
+```html
+<img src="logo.png" alt="Company Logo">
+```
+
+These are some of the commonly used HTML attributes.
+
+## 7. Global Attributes and Element-Specific Attributes
+
+One more important concept is that some attributes can be used with almost all HTML elements, while some attributes are supported only by particular elements.
+
+Attributes such as `id`, `class`, `style`, and `title` are called global attributes.
+
+They can be used with almost all HTML elements.
+
+For example:
+
+```html
+<h1 id="heading">Welcome</h1>
+
+<p class="description">Learning HTML</p>
+
+<div title="Information">Hello</div>
+```
+
+On the other hand, some attributes are specific to particular elements.
+
+For example:
+
+The `href` attribute is used with anchor elements.
+
+The `src` attribute is used with elements such as img, audio, and script.
+
+The `type` attribute is used with elements such as input, button, and script, with different meanings depending on the element.
+
+So, we should understand which attributes are supported by which HTML elements.
+
+## 8. Final Summary
+
+Let's quickly summarize what we have learned today.
+
+- HTML attributes provide additional information about HTML elements.
+- Attributes are generally written inside the opening tag.
+- An attribute consists of an attribute name, an equal sign, and an attribute value.
+- Attribute values can be enclosed within single or double quotation marks.
+- Unquoted attribute values are allowed only under certain conditions.
+- Attribute values containing spaces must be quoted.
+- We can use multiple attributes in a single HTML element.
+- Global attributes can be used with almost all HTML elements.
+- Element-specific attributes are supported by particular HTML elements.
+
+That's all for today's tutorial.
+
+In our next video, we will learn about Boolean Attributes and understand how they work with practical examples.
+
+Thank you for watching JCS TechVerse.
+
+Keep learning, keep practicing, and keep coding!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==============================================================================
+
+
+4) Attributes : Attributes contain extra information about the element that won't appear in the content. 
+An attribute should have:
+1-> A space between attirbute and the element name.
+2-> The attribute name, followed by an equal sign.
+3-> An attribute value, wrapped with opening and closing quote marks. If the value not wrapped with opening and closing quote marks then if value has spaces, upto first space only considered as value, remaining considered as Boolean attributes
+ Boolean attributes :  Attributes without value these are called Boolean attributes. Boolean attributes can only have one value, which is generally the same as the attribute name.
+
+
+
+                     UPTO ABOVE I HAVE REVISED ON 12-08-2025
+                    -----------------------------------------
+
+
+
+5) !DOCTYPE :  It is an "information" to the browser about what document type to expect.
+In older documents (HTML 4 or XHTML), the declaration is more complicated because the declaration must refer to a DTD (Document Type Definition). The <!DOCTYPE> declaration is NOT case sensitive. (docType, DocType,...  anyway we can give)
+In HTML 5, the declaration is simple :  <!DOCTYPE html>
+In HTML 4.01, the declaration like this :  <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html></html>  :  The <html> element is root element, this element wraps all the content on the page.
+<head></head> :  The <head> element is a container for metadata (information about data) and is placed between the <html> tag and the <body> tag. Metadata is data about the HTML document. Metadata is not displayed. Metadata typically define the document title, character set, styles, scripts, and other meta information.
+<meta charset="utf-8"> :  UTF(Unicode Transformation Format) .The charset attribute sets the characterset for your document to UTF-8, which includes most characters of human written languages.
+<title></title> :  This sets the title of the page, which is the title that appears in the browser tab when the page is loaded in. The page title is also used to describe the page when it is bookmarked.(title is used in google search results).
+<body></body> :  This contains all the content that displays on the page, including text, images, videos, games, playable audio tracks, or whatever else.      
+
+
+6) HTML Entities :  If you use one type of quote, you can include the other type of quote inside your attribute values. To use quote marks inside other quote marks of the same type(single quote or double quote), use HTML entities(escape sequence / is not work in html like in javascript). 
+html entity start with &(Ampersand) and ends with ;(semicolon). in HTML, the characters <, >, ", ' and & are special characters. They are parts of the HTML syntax itself.
+ WHITESPACES :  No matter how much whitespaces we use inside HTML element content(Which can include one or more space character, but also line breaks), the HTML parser reduces each sequence of whitespace to a single space when rendering the code.
+It can be easier to understand what is going on in your code if you have it nicely formatted.
+ HTML comments (<!-- -->) :  HTML has a mechanismm to write comments in the code. Browsers ignore comments, effectively making comments invisible to the user. The purpose of comments is to allow you to include notes in the code to explain your logic or coding.
+
+
+7) Metadata : Metadata is the data that describes HTML Document. For example who wrote it, and its summary.
+<title> :  This sets the title of the page, which is the title that appears in the browser tab when the page is loaded in. The page title is also used to describe the page when it is bookmarked.(title is used in google search results).
+<meta charset="utf-8"> :  UTF(Unicode Transformation Format) .The charset attribute sets the characterset for your document to UTF-8, which includes most characters of human written languages.
+many <meta> elements include name and content attributes:
+name specifies what type of information it contains.
+content specifies the actual meta content.
+<meta name="author" content="LeelaWebDev">
+Open Graph Data is metadata protocol that Facebook invented to provide richer metadata for websites.
+Twitter has its own proprietary metadata called Twitter Cards
+<meta name="twitter:title" content="Mozilla Developer Network">
+To further enrich your site design, you can add references to custom icons in your metadata, and these will be displayed in certain contexts. The most commonly used of these is the favicon. It is the first icon of this type, a 16 pixel square icon used in multiple places. The favicon is saved in .ico format. Most browsers will support favicons in more common formats like .gif or .png, but using the ICO format will ensure it works as far back as Internet Explorer 6. 
+Besides Metadata we can also add the css and the javascript in the head.
+It's worth mentioning that you can set the language of your page. This can be done by adding the lang attribute to the opening HTML tag.
+<html lang="en-US">
+If its language is set the HTML document will be indexed more effectively by search engines and it is useful to people with visual impairments using screen readers.
+We can also set subsections of our document to be recognized as different languages.
+
+
+8) Headings and Paragraphs :  Most structured text consists of headings and paragraphs, whether you are reading a story, a newspaper, a college textbook, a magazine, etc.
+Structured content makes the reading experience easier and more enjoyable.
+There are six heading elements present in html those are h1, h2, h3, h4, h5, h6
+Each element represents a different level of content in the document. <h1> represents the main heading,
+<h2> represents subheadings,
+<h3> represents sub-subheadings, and so on.
+Preferably, you should use a single <h1> per page - this is the top level heading, and all others sit below this in the hierarchy.
+Make sure you use the headings in the correct order in the hierarchy. Don't use <h3> elements to represent subheadings, followed by <h2> elements to represent sub-subheadings -- that doesn't make sense and will lead to weired results.
+Of the six heading levels available, you should aim to use no more than three per page, unless you feel it is necessary. Documents with many levles becomes unwieldy and difficult to navigate. On such occasions, it is advisable to spread the content over multiple pages if possible.
+the <h1> element is a semantic element, by default, the browser will give it a large font size to make it look like a heading, also we can style an element look like main heading using CSS. More importantly, its semantic value will be used in multiple ways, for example by search engines and screen readers.
+
+
+9) Lists are everywhere in life -- from your shopping list to the list of directions you subconsiously follow.
+Lists are everywhere on the web, too, and we've got three different types.
+Unordered Lists: Unordered lists are used to mark up lists of items for which the order of the items doesn't matter. example is shopping list.
+Every unordered list starts off with a <ul> element -- this wraps around all the list items,  wrap each list item in a <li> (list item) element.
+Ordered Lists: Ordered lists are lists in which the order of the items does matter. Let's take a set of directions as an example.
+The markup structure is the same for unordered lists, except that you have to wrap the list items in an <ol> element, rather than <ul>.
+Nesting Lists: It is perfectly ok to nest one list inside another one. 
+
+
+10) In human language, we often emphasize certain words to alter the meaning of a sentence, and we often want to mark certain words as important or different in some way.
+HTML provides various semantic elements to allow us to mark up textual content with such effects.
+when we want to add emphasis in spoken language, we stress certain words, subtly altering the meaning of what we are saying. Similarly, in written language we tend to stress words by putting them in italics.
+in HTML  we use <em> (emphasis) element to mark up such instances. As well as making the document more interesting to read, these are recognized by screen readers and spoken out in a different tone of voice.
+Browsers style this as italic by default, but you shouldn't use this tag purely to get italic styling. To do that, you'd use a <span> element and some CSS, or perhaps an <i> element.
+-> For importance words, we tend to stress them in spoken language and bold them in written language. In HTML we use the <strong> element to mark up such instances. As well as making the document more useful, again these are recognized by screen readers and spoken in a different tone of voice
+-> strong is used to provide strong importance while em is used to provide a mild emphasis.
+
+
+11) Italic i, Bold b, Underline u Elements which only effect presentation and not semantics, are known as presentational elements. They came about so people could write bold, italics or underlined text in an era when CSS was still supported poorly or not at all. 
+<i> is used to convey a meaning traditionally conveyed by italic: foreign words, taxonomic designation, technical terms, etc...
+<b> is used to convey a meaning traditionally conveyed by bold: key words, product names, lead sentence, etc...
+<u> is used to convey a meaning traditionally conveyed by underline: proper name, misspelling, etc...
+
+
+12) Hyperlinks are one of the most exciting innovations the web has to offer. They've been a feature of the web since the beginning, and are what makes the web a web. Hyperlinks allow us to link documents to other documents or resources, link to specific parts of documents, or make apps available at a web address. Almost any web content can be converted to a link so that when clicked or otherwise activated the web browser goes to another web address. A basic link is created by wrapping the text or other content, inside an <a> element and using the href attribute, also known as a Hypertext Reference, or target, that contains the web address. Another attribute you may want to add to your links is title. The title contains additional information about the link, such as which kind of information the page contains, or things to be aware of on the web site. As mentioned before, almost any content can be made into a link, even block-level elements. If you have an image you want to make into a link, use the <a> element and reference the image file with the <img> element.
+
+
+13)An absolute path is the whole path name required to access the location in the file system.
+For example: C:\Program Files\Internet Explorer\iexplorer.exe.
+Where as a relative path is in relation to some landmark, usually your main executable files location or the 'start in' location set when you open the program.
+For example if your main executable is in C:\Program Files\ the relative path to iexplorer.exe is Internet Explorer\iexplorer.exe.
+ To fully understand link targets, you need to understand URLs and file paths. A URL, or Uniform Resource Locator is a string of text that defines where something is located on the Web. For example, Google English homepage is located at https://www.google.com
+URLs use paths to find files. Paths specify where the file you're intrested in is located in the filesystem. We can move one step up using ../filename and one step down using foldername/filename and so on up to any level.
+It's possible to link to a specific part of an HTML document, known as a document fragment, rather than just to the top of the document. To do this you first have to assign an id attribute to the element you want to link to. It normally makes sense to link to a specific heading, to link to that specific id, you'd include it at the end of the URL, preceded by a hash/pound symbol (#).
+You can even use the document fragment reference on its own to link to another part of the current document, you'd include it as a value using a has/pound symbol.
+
+
+14) In HTML we have totally three types of lists. Ordered lists, Unordered list and Description lists. we will occasionally come across description list. 
+The purpose of these lists is to mark up a set of items and their associated descriptions, such as terms and definitions, or questions and answers. 
+Description lists use a different wrapper than the other list types which is <dl>, in addition each term is wrapped in a <dt> (description term) element, and each description is wrapped in a <dd> (description definition) element.  
+It is also permitted to have a single description term with multiple description definitions.
+
+
+15) HTML also has features available for marking up quotations; which element you use depends on whether you are making up a block or inline quotation.
+If a section of block level content (be it a paragraph, multiple paragraphs, a list, etc.) is quoted from somewhere else, you should wrap it inside a <blockquote> element.
+You can also include a URL pointing to the source of the quote inside a cite attribute.
+Inline quotations work in exactly the same way, except that they use the <q> element and browser will wrap content inside double quotations for <q> element.
+
+
+16) Code : The <code> HTML element displays its contents styled in a fashion intended to indicate that the text is a short fragment of computer code.
+Pre : For retaining whitespace (generally code blocks) - if you use indentation or excess whitespace inside your text, browsers will ignore it and you will not see it on your rendered page. If you wrap the text in <pre></pre> tags however, your whitespace will be rendered identically to how you see it in your editor.
+Var : Var element is used for specifically marking up variable names.
+<kbd> : The keyboard input element.
+The <kbd> HTML element represents a span of inline text denoting textual user input from a keyboard, voice input, or any other text entry device.
+<samp> : The Sample Output element.
+The <samp> HTML element is used to enclose inline text which represents sample (or quoted) output from a computer program. Its contents are typically rendered using the browser's default monospaced font (such as Courier or Lucida Console).
+
+
+17) Hyperlinks are one of the most exciting innovations the Web has to offer. They've been a feature of the web since the begining, and are what makes the Web a web. 
+Hyperlinks allow us to link documents to other documents or resources, link to specific parts of documents, or make apps available at a web address.
+A basic link is created by wrapping the text or other content, inside an <a> element and using the href attribute, also known as a Hypertext Reference, or target, that contains the web address.
+Another attribute you may want to add to your links is title. The title contains additional information about the link, such as which kind of information the page contains, or things to be aware of on the web site.
+Almost any content can be made into a link, even block-level elements. If we have an image and we want to make into a link, we should use the <a> element and reference the image file with the <img> element.
+ 
+
+18) To fully understand link targets, we need to understand URLs and file paths.
+A URL, or Uniform Resource Locator is a string of text that defines where something is located on the web. For example, Google homepage is located at https://www.google.com/. URLs use paths to find files. Paths specify where the file you're intrested in is located in the filesystem.
+Absolute URL : Points to a location defined by its absolute location on the web, including protocol and domain name. For example, if an index.html page is uploaded to a directory called projects that sits inside the root of a web server, and the web site's domain is https://www.example.com, the page would be available at https://www.example.com/projects/index.html.
+An absolute URL will always point to the same location, no matter where it's used.
+Relative URL: Points to a location that is relative to the file we are linking from.
+
+
+19) HTML has number of block level elements used to define areas of our website.
+Basic Sections of the website: Website looks better if it is properly structured with the proper HTML Elements. 
+Header: Usually a big strip across the top with a big heading, logo, and perhaps a tagline. This usually stays the same from one webpage to another.
+Navigation Bar: Links to the site's main sections, usually represented by menu buttons, links, or tabs. Like the header this content usually remains consistent from one webpage to another.
+Many web designers consider the navigation bar to be part of the header rather than an individual component, but that's not a requirement, in fact, some also argue that having the two seperate is better for accessibility.
+Main Content: A big area in the center that contains most of the unique content of a given webpage, for example, the video we want to watch, or the main story we're reading, or the map we want to view, or the news headlines, etc. This is the one part of the website that definitely will vary from page to page!
+Sidebar: Some peripheral info, links, quotes, ads, etc. Usually, this is contextual to what is contained in the main content (for example on a news article page, the sidebar might contain the author's bio, or links to related articles) but there are also cases where you'll find some recurring elements like a secondary navigation system.
+Footer: A strip across the bottom of the page that generally contains fine print, copyright notices, or contact info. It's a place to put common information (like the header) but usually, that information is not critical or secondary to the website itself. The footer is also sometimes used for SEO purposes, by providing links for quick access to popular content.
+Some websites have more columns, some are a lot more complex, but we get the idea.
+In our HTML code, we can mark up sections of content based on their functionality, we can use elements that represent the sections of content. To implement such semantic mark up, HTML provides dedicated tags that we can use to represent such sections.
+->  header: <header>
+->  navigation bar: <nav>
+->  main content: <main>, with various content subsections represented by <article>, <section>, and <div> elements. sidebar: <aside> often placed inside <main>
+-> footer: <footer>
+
+
+20) It's good to understand the overall meaning of all the HTML sectioning elements in detail, as we will work on gradually as we start to get more experience with web development.
+<main> is for content unique to the page. Use <main> only once per page, and put it directly inside <body>. Ideally this shouldn't be nested within other elements.
+<section> is similar to <article>, but it is more for grouping together a single part of the page that constitutes one single piece of functionality (e.g., a mini map, or a set of article headlines and summaries), or a theme. It's considered best practice to begin each section with a heading; also note that we can break <article>s up into different <section>s, or <section>s up into different <article>s, depending on the context.
+<aside> contains content that is not directly related to the main content but can provide additional information indirectly related to it (glossary entries, author biography, related links, etc.).
+<header> represents a group of introductory content. If it is a child of <body> it defines the global header of a webpage, but if it's a child of an <article> or <section> it defines a specific header for that section (try not to confuse this with titles and headings).
+<nav> contains the main navigation functionality for the page. Secondary links, etc., would not go in the navigation.
+Footer represents a group of end content for a page.
+Non Semantic Wrappers: Sometimes we'll come across a situation where we can't find an ideal semantic element to group some items together or wrap some content. Sometimes we might want to just group a set of elements together to affect them all as a single entity with some CSS or JavaScript. For cases like these, HTML provides the <div> and <span> elements. You should use these preferably with a suitable class attribute, to provide some kind of label for them so they can be easily targeted. <span> is an inline non-semantic element, which we should only use if we can't think of a better semantic text element to wrap our content, or don't want to add any specific meaning. <div> is a block level non-semantic element, which we should only use if we can't think of a better semantic block element to use, or don't want to add any specific meaning.
+
+
+21) Writing HTML is fine, but what if something goes wrong, and we can't work out where the error in the code is.
+HTML is not as complicated to understand as JavaScript. HTML is not compiled into a different form before parses it and shows the result (it is interpreted, not compiled).
+HTML's element syntax is arguably a lot easier to understand than a "real programming language" like JavaScript, or Python.
+The way that browsers parse HTML is a lot more permissive than how programming languages are run, which is both a good and a bad thing.
+So what do we mean by permissive? Well, generally when we do something wrong in code, there are two main types of error that we'll come across:
+-> Syntax Errors
+-> Logical Erros
+Syntax Errors: These are spelling or punctuation errors in our code that actually cause the program not to run. These are usually easy to fix as long as we are familiar with the language's syntax and know what the error messages mean.
+Logic Erros: These are errors where the syntax is actually correct, but the code is not what we intended it to be, meaning that the program runs incorrectly. These are often harder to fix than syntax errors, as there isn't an error message to direct us to the source of the error.
+HTML itself doesn't suffer from syntax errors because browsers parse it permissively, meaning that the page still displays even if there are syntax errors.
+Browsers have built-in rules to state how to interpret incorrectly written markup, so we'll get something running, even if it is not what we expected. This, of course, can still be a problem!
+
+
+22) In order to put a simple image on a webpage, we use the <img> element. This is an empty element (meaning that it has no text content or closing tag).
+Img Element requires a minimum of one attribute to be useful which is src attirbute. The src attirubte contains a path pointing to the image we want to embed in the page, which can be a relative or absolute URL, in the same way as href attribute values in <a> elements. The next attribute we'll look at is alt. Its value is supposed to be a textual description of the image, for use in situations where the image cannot be seen/displayed or takes a long time to render because of a slow internet connection.
+Why would we ever see or need alt text? It can come in handy for a number of resons: 
+-> The user is visually impaired, and is using a screen reader to read the web out to them. In fact, having alt text available to describe images is useful to most users.
+-> The spelling of the file or path name might be wrong.
+-> The browser doesn't support the image type. Some people still use text-only browsers, such as Lynx, which displays the alt text of images.
+-> You may want to provide text for search engines to utilize; for example, search engines can match alt text with search queries.
+-> Users have turned off images to reduce data transfer volume and distractions. This is especially common on mobile phones, and in countries where bandwidth is limited or expensive.
+Essentially, the key is to deliver a usable experience, even when the images can't be seen. This ensures all users are not missing any of the content.
+The another attribute was title attribute when we hover on image it will appear as a tooltip.
+NOTE: For img element if we didn't metion any width and height then the image which has width and height same would be applied in webpage and if we add width and height whenever we knows the both values to match the aspect ratio, if we don't know the aspect ration then we should mention either of them, so then the browser will adjust aspect ratio.
+
+
+23) Speaking of captions, there are a number of ways that we could add a caption to go with our image.
+<div class="figure">
+  <img src="images/dinosaur.jpg" 
+     alt="The head and torso of a dinosaur skeleton;
+          it has a large head with long sharp teeth"
+     width="400" height="341">
+  <p>A T-Rex on display in the Manchester University Museum.</p>
+</div>
+It contains the content we need, and is nicely stylable using CSS. But there is a problem here: there is nothing that semantically links the image to its caption, which can cause problems for screen readers.
+A better solution, is to use the HTML5 <figure> and <figcaption> elements. These are created for exactly this purpose: to provide a semantic container for figures, and to clearly link the figure to the caption.
+The <figcaption> element tells browsers, and assitive technology that the caption describes the other content of the <figure> element.
+A figure doesn't have to be an image. It is an independent unit of content that:
+-> Expresses our meaning in a compact, easy-to-grasp way.
+-> Could go in several places in the page's linear flow.
+-> Provides essential information supporting the main text.
+A figure could be several images, a code snippet, audio, video, equations, a table, or something else.
+We can also use CSS to embed images into webpages(and JavaScript, but that's another story entirely).
+The CSS background-image property, and the other background-* properties, are used to control background image placement. For example, to place a background image on every paragraph on a page, we could do this:
+p{
+   background-image: url("images/dinosaur.jpg");
+}
+The resulting embedded image is arguably easier to position and control than HTML images. So why bother with HTML images? CSS background images are for decoration only.
+If we just want to add something pretty to our page to enhance the visuals, this is fine. Though, such images have no semantic meaning at all. They can't have any text equivalents, are invisible to screen readers, and so on. This is where HTML images shine!
+If an image has meaning, in terms of our content, we should use an HTML image. If an image is purely decoration, we should use CSS background images.
+
+
+24) Web developers have wanted to use video and audio on the Web for a long time, ever since the early 2000s when we started to have bandwidth fast enough to support any kind of video.
+In the early days, native web technologies such as HTML didn't have the ability to embed video and audio on the Web, so proprietary (or plugin-based) technologies like Flash -- and later Silverlight became popular for handling such content.
+This kind of technology worked OK, but it had a number of problems, including not working well with HTML/CSS features, security issues, and accessiblity issues.
+A few years later the HTML5 specification had such features added, with the <video> and <audio> elements, and some shiny new JavaScript APIs for controlling them.
+The <video> element allows us to embed a video very easily. A really simple example looks like this:
+<video src="rabbit320.webm" controls>
+  <p>
+       Your browser doesn't support HTML5 video. Here is a 
+	 <a href="rabbit320.webm"> 
+	    link to the video
+	 </a>
+       instead.
+  </p>
+</video>
+In the same way as for the <img> element, the src (source) attribute contains a path to the video we want to embed. It works in exactly the same way.
+Users must be able to control video and audio playback. we must either use the controls attribute to include the browser's own control interface, or build our interface using the appropriate JavaScript API.
+The paragraph inside the <video> tags This is called fallback content -- this will be displayed if the browser accessing the page doesn't support the <video> element, allowing us to provide a fallback for older browsers.
+Older browser like Internet Explorer or even an older version of Safari. The video won't play, because different browsers support different video (and audio) formats. Fortunately, there are things we can do to help prevent this from being a problem.
+<video controls>
+  <source src="rabbit320.mp4" type="video/mp4">
+  <source src="rabbit320.webm" type="video/webm">
+  <p> Your browser doesn't support HTML5 video. Here is a 
+      <a href="rabbit320.mp4">link to the video</a> instead. 
+  </p>
+</video>
+Here we've taken the src attribute out of the actual <video> tag, and instead included separate <source> elements that point to their own sources. In this case the browser will go through the <source> elements and play the first one that it has the codec to support.
+Each <source> element also has a type attribute. This is optional, but it is advised that we include it. The type attribute contains the MIME type of the file specified by the <source>, and browsers can use the type to immediately skip videos they don't understand.
+If type isn't included, browsers will load and try to play each file until they find one that works, which obviously takes time and is an unnecessary use of resources.
+There are a number of other features we can include when displaying an HTML video.
+
+
+25) There are a number of other features we can include when displaying an HTML video.
+<video controls width="400" height="400"
+	autoplay loop muted preload="auto"
+	poster="poster.png">
+    <source src="rabbit320.mp4" type="video/mp4">
+    <source src="rabbit320.webm" type="video/webm">
+    <p>Your browser doesn't support HTML video. Here is a 
+        <a href="rabbit320.mp4"> link to the video</a> instead.
+    </p>
+</video>
+Width and Height: We can control the video size either with these attributes or with CSS. In both cases, videos maintain their native width-height ratio - known as the aspect ratio. If the aspect ratio is not maintained by the sizes we set, the video will grow to fill the space horizontally, and the unfilled space will just be given a solid background color by default.
+Autoplay: Makes the audio or video start playing right away, while the rest of the page is loading. We are advised not to use autoplaying video (or audio) on our sites, because users can find it really annoying.
+Loop: Makes the video (or audio) start playing again whenever it finishes. This can also be annoying, so only use if really necessary.
+Muted: Causes the media to play with the sound turned off by default.
+Poster: The URL of an image which will be displayed before the video is played. It is intended to be used for a splash screen or advertising screen.
+Preload: Used for buffering large files; it can take one of below three values
+-> "none" does not buffer the file
+-> "auto" buffers the media file
+-> "metadata" buffers only the metadata for the file.
+
+
+26) The <audio> element works just like the <video> element, with a few small differences.
+<audio controls>
+   <source src="viper.mp3" type="audio/mp3">
+   <source src="viper.ogg" type="audio/ogg">
+   <p>Your browser doesn't support HTML5 audio. Here is a
+        <a href="viper.mp3">link to the audio</a> instead.
+   </p>
+</audio>
+This takes up less space than a video player, as there is no visual component - we just need to display controls to play the audio. Other differences from HTML video are as follows:
+-> The <audio> element doesn't support the width/height attributes -- again, there is no visual component, so there is nothing to assign a width or height to.
+-> It also doesn't support the poster attribute -- again, no visual component.
+Other than this, <audio> supports all the same features as <video>.
+
+
+27) Now we have clear idea of embedding things into webpage like Audio, Video and Image.
+At this point we'd like to take somewhat of a sideways step, looking at some elements that allow us to embed a wide variety of content types into our webpages: the <iframe>, <embed> and <object> elements.
+<iframe>s are for embedding other web pages, and the other two allow us to embed PDFs, SVG, and even Flash -- a technology that is on the way out, but which we'll still see semi-regularly.
+A long time ago on the Web, it was popular to use frames to create websites -- small parts of a website stored in individual HTML pages.
+These were embedded in a master document called a frameset, which allowed us to specify the area on the screen that each frame filled, rather like sizing the columns and rows of a table.
+A little while later (late 90s, early 2000s), plugin technologies became very popular, such as Java Applets and Flash -- these allowed web developers to embed rich content into webpages such as videos and animations, which just weren't available through HTML alone.
+Embedding these technologies was achieved through elements like <object>, and the lesser-used <embed>, and they were very useful at the time. They have since fallen out of fashion due to many problems, including accessibility, security, file size, and more.
+These days major browsers have stopped supporting plugins such as Flash.
+Finally, the <iframe> element appeared (along with other ways of embedding content, such as <canvas>, <video>, etc.) This provides a way to embed an entire web document inside another one, as if it were an <img> or other such element, and is used regularly today.
+		
+
+28) <iframe> elements are designed to allow us to embed other web documents into the current document.
+This is great for incorporating third-party content into our website that we might not have direct control over and don't want to have to implement our own version. 
+There are some serious Security concerns to consider with <iframe>s, but this doesn't mean that we shouldn't use them in our websites.
+<iframe src="https://developer.mozilla.org/en-US/docs/Glossary"
+     width="100%" height="500" allowfullscreen sandbox>
+   <p>
+      <a href="/en-US/docs/Glossary">
+         Fallback link for browsers that don't support iframes
+      </a>
+   </p>
+</iframes>
+Border: none
+If used, the <iframe> is displayed without a surrounding border. Otherwise, by default, browsers display the <iframe> with a surrounding border (which is generally undesirable).
+NOTE : in code border="0" doesn't work, we have to add frameborder="0" 
+allowFullScreen:
+If set, the <iframe> is able to be placed in fullscreen mode using the Fullscreen API (somewhat beyond the scope of this article.)
+src:
+This attribute, as with <video>/<img>, contains a path pointing to the URL of the document to be embedded.
+Width and height:
+These attributes specify the width and height we want the iframe to be.
+In the same way as other similar elements like <video>, we can include fallback content between the opening and closing <iframe></iframe> tags that will appear if the browser doesn't support the <iframe>. In this case, we have included a link to the page instead. It is unlikely that we'll come across any browser that doesn't support <iframe>s these days.
+Sandbox: 
+This attribute, which works in slightly more modern browsers that the rest of the <iframe> features (e.g. IE 10 and above) requests heightened security settings.
+
+
+29) Vector graphics are very useful in many circumstances -- they have small file sizes and are highly scalable, so they don't pixelate when zoomed in or blown up to a large size.
+On the web, we'll work with two types of images -- raster images, and vector images
+-> Raster images are defined using a grid of pixels -- a raster image file contains information showing exactly where each pixel is to be placed, and exactly what color it should be. Popular web raster formats include Bitmap (.bmp), PNG (.png), and GIF (.gif).
+-> Vector images are defined using algorithms -- a vector image file contains shape and path definitions that the computer can use to work out what the image should look like when rendered on the screen. The SVG (SCALABLE VECTOR GRAPHICS) format allows us to create powerful vector graphics for use on the Web. 
+The difference becomes apparent when we zoom in the page -- the PNG image becomes pixelated as we zoom in because it contains information on where each pixel should be (and what color). When it is zoomed, each pixel is increased in size to fill multiple pixels on screen, so the image starts to look blocky.
+The vector image however continues to look nice and crisp, because no matter what size it is, the algorithms are used to work out the shapes in the image, with the values being scaled as it gets bigger.
+Vector image files are much lighter than their raster equivalents, because they only need to hold a handful of algorithms, rather than information on every pixel in the image individually.
+SVG is an XML-based language for describing vector images, it's basically markup, like HTML, except that we've got many different elements for defining the shapes we want to appear in our image, and the effects we want to apply to those shapes.
+SVG is for marking up graphics, not content. At the simplest end of the spectrum, we've got elements for creating simple shapes, like <circle> and <rect>.
+SVG has some additional advantages besides those described so far:
+-> Text in vector images remains accessible (which also benifits our SEO).
+-> SVGs lend themselves well to styling/scripting, because each component of the image is an element that can be styled via CSS or scripted via JavaScript.
+So why would anyone want to use raster graphics over SVG? Well, SVG does have some disadvantages:
+-> SVG can get complicated very quickly, meaning that file sizes can grow; complex SVGs can also take significant processing time in the browser.
+-> SVG can be harder to create than raster images, depending on what kind of images we are trying to create.
+-> SVG is not supported in older browsers, so may not be suitable if we need to support older versions of Internet Explorer with our web site (SVG started being supported as of IE9.)
+
+
+30) To embed an SVG via an <img> element, we just need to reference it in the src attribute as we'd expect. We will need a height or a width.
+Benifits of adding SVG via an <img> element:
+-> Quick, familiar image syntax with built-in text equivalent available in the alt attribute.
+-> We can make the image into a hyperlink easily by nesting the <img> inside an <a> element.
+-> The SVG file can be cached by the browser, resulting in faster loading times for any page that uses the image loaded in the future.
+Disadvantages of adding SVG via an <img> element:
+-> We cannot manipulate the image with JavaScript.
+-> If we want to control the SVG content with CSS, we must include inline CSS styles in our SVG code. (External stylesheets invoked from the SVG file take not effect.)
+-> We cannot restyle the image with CSS pseudoclasses (like :focus).
+Another method of adding SVG image is We can also add directly the SVG code in the HTML. There are also some pros and cons.
+Pros:
+-> Putting our SVG inline saves an HTTP request, and therefore can reduce a bit our loading time.
+-> We can assign classes and ids to SVG elements and style them with CSS, either within the SVG or wherever we put the CSS style rules for our HTML document. In fact, we can use any SVG presentation attribute as a CSS property.
+-> Inlining SVG is the only approach that lets us use CSS interactions (like :focsu) and CSS animations on our SVG image (even in our regular stylesheet.)
+-> We can make SVG markup into a hyperlink by wrapping it in an <a> element.
+Cons:
+-> This method is only suitable if we're using the SVG in only one place. Duplication makes for resource-intensive maintainance.
+-> Extra SVG code increases the size of our HTML file.
+-> The browser cannot cache inline SVG as it would cache regular image assets, so pages that include the image will not load faster after the first page containing the image is loaded.
+Third Method was, we can open SVG images in our browser just like webpages. So embedding an SVG document with an <iframe> is done.
+This is definitely not the best method to choose.
+Cons:
+-> iframes don't have a fallback mechanism, as we can see, but browsers only display the fallback if they lack support for iframes altogether.
+-> Moreover, unless the SVG and our current webpage have the same origin, we cannot use JavaScript on our main webpage to manipulate the SVG.
+
+
+31) srcset, src, sizes attributes
+
+
+32) 
+
+
+
+
+
+
+
+
+==============================
