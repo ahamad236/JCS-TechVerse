@@ -1,128 +1,5 @@
 
 
-
-			 LINKS HAVE TO CHECK LATER
-			---------------------------
-
-
-1) link for html responsive -> https://www.w3schools.com/html/html_responsive.asp
-
-2) COMPILER VS INTERPRETER -> (https://www.bing.com/search?qs=AS&pq=compiler+vs+inter&sk=CSYN1&sc=16-17&pglt=299&q=compiler+vs+interpreter&cvid=cc3ae21cdb444bda91a892c27593ec8c&gs_lcrp=EgRlZGdlKgYIARAAGEAyBggAEEUYOTIGCAEQABhAMgYIAhAAGEAyBggDEAAYQDIGCAQQABhAMgYIBRAAGEAyBggGEAAYQDIGCAcQABhAMgYICBAAGEDSAQg2NzAzajBqMagCALACAA&FORM=ANNTA1&PC=U531)
-
-3) HOW TO CONVERT YOUTUBE VIDEO CONTENT INTO TEXT FORM	-> IF ANYTHING ALREADY HAVE TO CONVERT THIS SCENARIO, THEN I NEED TO KNOW HOW TO USE OTHERWISE HAVE TO MAKE ONE PROJECT FOR THIS
-
-
-==================================================
-
-
-			 VOCABULARY
-			------------
-
--> PROPRIETARY
-
--> VISUAL IMPAIRMENTS
-
--> UNWIELDY  
-
--> SEMANTIC 
-
--> EMPHASIZE
-
--> SUBTLY
- 
--> TEND 
-
--> EMPHASIS
-
--> CONVEYED  
-
--> TAXONOMIC DESIGNATION 
-
--> INDENTED
-
--> CRUCIAL
-
--> QUOTED
-
--> NOTATION
-
--> FEASIBILITY
-
--> ARGUABLY
-
--> PERMISSIVE
-
--> CODEC
-
--> ANNOYING
-
--> INTENDED 
-
--> BLOWN UP
-
--> APPARENT 
-
--> BLOCKY 
-
--> SPECTRUM 
-
--> LEND 
-
-
-
-
-=================================================
-
-			 TERMINOLOGY
-			-------------
-
--> IT IS ALSO PERMITTED
-
--> WHICHEVER IS APPROPRIATE FOR YOU
-
--> TO BE AWARE
-
--> DEFAULT MARKUP 
-
--> AS A TOOLTIP
-
--> SOME PERIPHERAL INFO
-
--> ONE AND THE SAME ONLY 
-
--> THAT DEPENDS ON YOUR CONTEXT
-
--> THAT CONSTITUTES ONE SINGLE PAGE
-
--> BROWSERS PARSE IT PERMISSIVELY
-
--> IF USER IS VISUALLY IMPAIRED
-
--> SCREEN READERS LIKE ALEXA OR GOOGLE ASSISTANCE
-
--> SEARCH ENGINES LIKE GOOGLE, YAHOO AND BING THEY CANNOT READ IMAGES
-
--> ANNOTATING IMAGES
-
--> MOST PROPABLY RELY ON THIS
-
--> THESE ARE THE PROBLEMS RAISED
-
--> MIME TYPE
-
--> CODE SNIPPET
-
--> HEIGHTENED 
-
--> THE COMMON CODE HTML5 BLUEPRINT 
-
-
-
-===============================================
-
-
-		TOPICS (Leela Web Dev)
-
 1) Introduction to HTML Hyper Text Markup Language - HTML
 2) Learn HTML Element Structure, Content, Tags, Nesting Elements & Empty Elements - HTML Tutorial
 keypoints :  opening tag, content, closing tag, element, Nesting Elements(wrong way and right way of nesting), Empty elements
@@ -138,10 +15,6 @@ keypoints :  metdata,  title,  meta charset='UTF-8',  <meta  name  content  >,  
 8) HTML Text Formatting using Heading and Paragraph Elements - HTML
 9) HTML Lists | Unordered Lists (ul Element) vs Ordered Lists (ol Element). Nested Lists in HTML3
 10) Emphasizing the Text using Emphasis em Element and Strong Element - HTML
-
-
-ON 17-12-2023, 24-4-2024 STOPPED HERE FIRST REVISION
-
 11) Italic i Element, Bold b Element, Underline u Element for formatting Text in HTML
 12) Creating Hyperlinks using a Element and its attributes href ( Hyper Text Reference ) - HTML
 13) Hyper Links URL Paths. Absolute Path vs Relative Path for adding in the href attribute - HTML
@@ -151,10 +24,6 @@ ON 17-12-2023, 24-4-2024 STOPPED HERE FIRST REVISION
 17) Creating HyperLinks with A Element, href, title attributes for navigating between pages - HTML
 18) Absolute vs Relative URL Paths. Add Url paths and the Document Fragment in href attribute - HTML
 19) Understand Website Structure and Sections of Webpage like Header, Navbar, Main, Footer - HTML
-
-
-	 HAVE TO START SPEAKING PRACTICE FROM BELOW ONWARDS
-	----------------------------------------------------
 20) Practical Implementation of the HTML Layout Elements for Structuring Webpage Content - HTML
 21) Debugging HTML when errors encountered. Validate HTML Document using HTML Validator tool - HTML
 22) Embed Images in the HTML using IMG Element and its attributes like src, alt and title - HTML
