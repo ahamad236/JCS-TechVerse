@@ -155,43 +155,25 @@ Example 1:
 These are some of the commonly used HTML attributes.
 
 
-
-
-
-## 7. Global Attributes and Element-Specific Attributes
-
-One more important concept is that some attributes can be used with almost all HTML elements, while some attributes are supported only by particular elements.
-
-Attributes such as `id`, `class`, `style`, and `title` are called global attributes.
-
-They can be used with almost all HTML elements.
-
-For example:
-
-```html
+7. Global Attributes and Element-Specific Attributes
+-> One more important concept is that some attributes can be used with almost all HTML elements, while some attributes are supported only by particular elements.
+-> Attributes such as `id`, `class`, `style`, and `title` are called global attributes.
+-> They can be used with almost all HTML elements.
+Example 1:
 <h1 id="heading">Welcome</h1>
 
 <p class="description">Learning HTML</p>
 
 <div title="Information">Hello</div>
-```
 
-On the other hand, some attributes are specific to particular elements.
+-> On the other hand, some attributes are specific to particular elements.
+Example 2:
+-> The `href` attribute is used with anchor elements.
+-> The `src` attribute is used with elements such as img, audio, and script.
+-> The `type` attribute is used with elements such as input, button, and script, with different meanings depending on the element.
+-> So, we should understand which attributes are supported by which HTML elements.
 
-For example:
-
-The `href` attribute is used with anchor elements.
-
-The `src` attribute is used with elements such as img, audio, and script.
-
-The `type` attribute is used with elements such as input, button, and script, with different meanings depending on the element.
-
-So, we should understand which attributes are supported by which HTML elements.
-
-## 8. Final Summary
-
-Let's quickly summarize what we have learned today.
-
+8. Final Summary
 - HTML attributes provide additional information about HTML elements.
 - Attributes are generally written inside the opening tag.
 - An attribute consists of an attribute name, an equal sign, and an attribute value.
@@ -202,11 +184,4 @@ Let's quickly summarize what we have learned today.
 - Global attributes can be used with almost all HTML elements.
 - Element-specific attributes are supported by particular HTML elements.
 
-That's all for today's tutorial.
-
-In our next video, we will learn about Boolean Attributes and understand how they work with practical examples.
-
-Thank you for watching JCS TechVerse.
-
-Keep learning, keep practicing, and keep coding!
 
