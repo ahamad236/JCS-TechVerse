@@ -1,1 +1,316 @@
 
+                  
+                  HTML Day 6: HTML Attributes in HTML
+
+1. Introduction to HTML Attributes
+In our previous videos, we learned about HTML elements, block elements, inline elements
+Now, let's understand how we can provide additional information to HTML elements using attributes.
+
+HTML attributes
+-> Attributes are used to provide additional information about an HTML element.
+-> They help us define the properties, behavior, or additional details of an element.
+-> Attributes are generally written inside the opening tag of an HTML element.
+Example1:
+<p id="firstParagraph">
+    This is my first paragraph.
+</p>
+-> Here, we have a paragraph element.
+-> We are using an attribute called `id`.
+-> The attribute name is `id`, and its value is `firstParagraph`.
+-> The id attribute provides a unique identifier to this paragraph element.
+-> Notice that the attribute is written inside the opening tag, not inside the content.
+-> Also, the attribute value itself does not appear as visible text on the webpage.
+-> Instead, it provides additional information about the element.
+
+Example2:
+<h1 title="Welcome Heading">
+    Welcome to HTML
+</h1>
+
+-> Here, we are using the `title` attribute.
+
+When the user moves the mouse pointer over the heading, the browser generally displays the title value as a tooltip.
+
+So, attributes provide additional information that helps the browser understand or handle an element.
+
+## 2. Syntax of HTML Attributes
+
+Now, let's understand the syntax of HTML attributes.
+
+An attribute generally consists of three important parts.
+
+1. A space between the element name and the attribute name.
+2. The attribute name, followed by an equal sign.
+3. An attribute value, generally enclosed within quotation marks.
+
+Let's understand this with an example.
+
+```html
+<a href="https://www.google.com">
+    Visit Google
+</a>
+```
+
+Here, we have an anchor element.
+
+Let's break down the attribute.
+
+First, we have a space between the element name `a` and the attribute name `href`.
+
+Second, we have the attribute name `href`, followed by an equal sign.
+
+Third, we have the attribute value `https://www.google.com`, enclosed within double quotation marks.
+
+The href attribute specifies the destination URL where the user will be redirected when clicking the link.
+
+This is the basic syntax of an HTML attribute.
+
+## 3. Single and Double Quotation Marks
+
+Now, let's understand which quotation marks we can use for attribute values.
+
+HTML allows us to use both single quotation marks and double quotation marks.
+
+For example, using double quotation marks:
+
+```html
+<p id="firstParagraph">
+    Hello World
+</p>
+```
+
+We can also write the same example using single quotation marks.
+
+```html
+<p id='firstParagraph'>
+    Hello World
+</p>
+```
+
+Both examples are valid HTML.
+
+However, using double quotation marks is a common convention.
+
+We should consistently use quotation marks because they make our HTML code easier to read and maintain.
+
+## 4. Can We Write Attribute Values Without Quotation Marks?
+
+Now, an interesting question.
+
+Can we write attribute values without quotation marks?
+
+Yes, HTML allows unquoted attribute values under certain conditions.
+
+For example:
+
+```html
+<input type=text>
+```
+
+Here, we have not used quotation marks around the value `text`.
+
+This is valid HTML because the value does not contain spaces or certain special characters.
+
+But let's look at another example.
+
+```html
+<p title=Welcome to HTML>
+    Hello World
+</p>
+```
+
+Here, we intended to provide `Welcome to HTML` as the value of the title attribute.
+
+But because we did not use quotation marks, the browser treats `Welcome` as the title attribute value.
+
+The remaining words, `to` and `HTML`, are interpreted as separate attribute names without assigned values.
+
+This is not what we intended.
+
+The correct way is:
+
+```html
+<p title="Welcome to HTML">
+    Hello World
+</p>
+```
+
+Now, the complete text `Welcome to HTML` is considered the value of the title attribute.
+
+So, whenever an attribute value contains spaces, we should enclose the complete value within quotation marks.
+
+As a best practice, always use quotation marks around attribute values.
+
+## 5. Multiple Attributes in an HTML Element
+
+Now, let's understand whether we can use multiple attributes in a single HTML element.
+
+Yes, we can use multiple attributes in the same opening tag.
+
+For example:
+
+```html
+<input
+    type="text"
+    id="username"
+    placeholder="Enter your name"
+    required
+>
+```
+
+Here, we are using four attributes.
+
+Let's understand each one.
+
+The `type` attribute specifies the type of input field.
+
+The `id` attribute provides an identifier to the input element.
+
+The `placeholder` attribute displays a hint inside the input field.
+
+The `required` attribute indicates that the user must enter a value before submitting the form.
+
+So, a single HTML element can contain multiple attributes.
+
+We just need to separate each attribute with a space.
+
+Also, the order of attributes generally does not matter.
+
+For example:
+
+```html
+<input
+    placeholder="Enter your name"
+    id="username"
+    type="text"
+>
+```
+
+This is also valid HTML.
+
+## 6. Commonly Used HTML Attributes
+
+Now, let's look at some commonly used HTML attributes.
+
+**1. id**
+
+The id attribute provides a unique identifier to an HTML element.
+
+```html
+<h1 id="mainHeading">Welcome</h1>
+```
+
+**2. class**
+
+The class attribute is used to assign one or more class names to an element.
+
+It is commonly used to apply CSS styles or select elements using JavaScript.
+
+```html
+<p class="description">
+    Learning HTML
+</p>
+```
+
+**3. style**
+
+The style attribute is used to apply inline CSS styles directly to an HTML element.
+
+```html
+<p style="color: blue;">
+    Hello World
+</p>
+```
+
+Here, the paragraph text appears blue.
+
+**4. title**
+
+The title attribute provides additional information, generally displayed as a tooltip.
+
+```html
+<button title="Click to submit">
+    Submit
+</button>
+```
+
+**5. href**
+
+The href attribute specifies the destination of a link.
+
+```html
+<a href="https://www.google.com">
+    Google
+</a>
+```
+
+**6. src**
+
+The src attribute specifies the location of an external resource, such as an image.
+
+```html
+<img src="cat.jpg" alt="Cute Cat">
+```
+
+**7. alt**
+
+The alt attribute provides alternative text for an image.
+
+```html
+<img src="logo.png" alt="Company Logo">
+```
+
+These are some of the commonly used HTML attributes.
+
+## 7. Global Attributes and Element-Specific Attributes
+
+One more important concept is that some attributes can be used with almost all HTML elements, while some attributes are supported only by particular elements.
+
+Attributes such as `id`, `class`, `style`, and `title` are called global attributes.
+
+They can be used with almost all HTML elements.
+
+For example:
+
+```html
+<h1 id="heading">Welcome</h1>
+
+<p class="description">Learning HTML</p>
+
+<div title="Information">Hello</div>
+```
+
+On the other hand, some attributes are specific to particular elements.
+
+For example:
+
+The `href` attribute is used with anchor elements.
+
+The `src` attribute is used with elements such as img, audio, and script.
+
+The `type` attribute is used with elements such as input, button, and script, with different meanings depending on the element.
+
+So, we should understand which attributes are supported by which HTML elements.
+
+## 8. Final Summary
+
+Let's quickly summarize what we have learned today.
+
+- HTML attributes provide additional information about HTML elements.
+- Attributes are generally written inside the opening tag.
+- An attribute consists of an attribute name, an equal sign, and an attribute value.
+- Attribute values can be enclosed within single or double quotation marks.
+- Unquoted attribute values are allowed only under certain conditions.
+- Attribute values containing spaces must be quoted.
+- We can use multiple attributes in a single HTML element.
+- Global attributes can be used with almost all HTML elements.
+- Element-specific attributes are supported by particular HTML elements.
+
+That's all for today's tutorial.
+
+In our next video, we will learn about Boolean Attributes and understand how they work with practical examples.
+
+Thank you for watching JCS TechVerse.
+
+Keep learning, keep practicing, and keep coding!
+
