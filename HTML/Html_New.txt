@@ -2,11 +2,8 @@
                   
                   HTML Day 6: HTML Attributes in HTML
 
-1. Introduction to HTML Attributes
-In our previous videos, we learned about HTML elements, block elements, inline elements
-Now, let's understand how we can provide additional information to HTML elements using attributes.
 
-HTML attributes
+1. HTML attributes introduction
 -> Attributes are used to provide additional information about an HTML element.
 -> They help us define the properties, behavior, or additional details of an element.
 -> Attributes are generally written inside the opening tag of an HTML element.
@@ -26,74 +23,45 @@ Example2:
 <h1 title="Welcome Heading">
     Welcome to HTML
 </h1>
-
 -> Here, we are using the `title` attribute.
+-> When the user moves the mouse pointer over the heading, the browser generally displays the title value as a tooltip.
+-> So, attributes provide additional information that helps the browser understand or handle an element.
 
-When the user moves the mouse pointer over the heading, the browser generally displays the title value as a tooltip.
 
-So, attributes provide additional information that helps the browser understand or handle an element.
-
-## 2. Syntax of HTML Attributes
-
-Now, let's understand the syntax of HTML attributes.
-
+2. Syntax of HTML Attributes
 An attribute generally consists of three important parts.
-
-1. A space between the element name and the attribute name.
-2. The attribute name, followed by an equal sign.
-3. An attribute value, generally enclosed within quotation marks.
-
-Let's understand this with an example.
-
-```html
+-> A space between the element name and the attribute name.
+-> The attribute name, followed by an equal sign.
+-> An attribute value, generally enclosed within quotation marks.
+Example 1:
 <a href="https://www.google.com">
     Visit Google
 </a>
-```
+-> Here, we have an anchor element.
+-> First, we have a space between the element name `a` and the attribute name `href`.
+-> Second, we have the attribute name `href`, followed by an equal sign.
+-> Third, we have the attribute value `https://www.google.com`, enclosed within double quotation marks.
+-> The href attribute specifies the destination URL where the user will be redirected when clicking the link.
+-> This is the basic syntax of an HTML attribute.
 
-Here, we have an anchor element.
 
-Let's break down the attribute.
-
-First, we have a space between the element name `a` and the attribute name `href`.
-
-Second, we have the attribute name `href`, followed by an equal sign.
-
-Third, we have the attribute value `https://www.google.com`, enclosed within double quotation marks.
-
-The href attribute specifies the destination URL where the user will be redirected when clicking the link.
-
-This is the basic syntax of an HTML attribute.
-
-## 3. Single and Double Quotation Marks
-
-Now, let's understand which quotation marks we can use for attribute values.
-
-HTML allows us to use both single quotation marks and double quotation marks.
-
-For example, using double quotation marks:
-
-```html
+3. Single and Double Quotation Marks
+-> Now, let's understand which quotation marks we can use for attribute values.
+-> HTML allows us to use both single quotation marks and double quotation marks.
+Example 1:
 <p id="firstParagraph">
     Hello World
 </p>
-```
-
 We can also write the same example using single quotation marks.
-
-```html
 <p id='firstParagraph'>
     Hello World
 </p>
-```
+-> Both examples are valid HTML.
+-> However, using double quotation marks is a common convention.
+-> We should consistently use quotation marks because they make our HTML code easier to read and maintain.
 
-Both examples are valid HTML.
 
-However, using double quotation marks is a common convention.
-
-We should consistently use quotation marks because they make our HTML code easier to read and maintain.
-
-## 4. Can We Write Attribute Values Without Quotation Marks?
+4. Can We Write Attribute Values Without Quotation Marks?
 
 Now, an interesting question.
 
