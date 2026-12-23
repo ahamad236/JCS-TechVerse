@@ -61,174 +61,102 @@ We can also write the same example using single quotation marks.
 -> We should consistently use quotation marks because they make our HTML code easier to read and maintain.
 
 
-4. Can We Write Attribute Values Without Quotation Marks?
-
-Now, an interesting question.
-
-Can we write attribute values without quotation marks?
-
-Yes, HTML allows unquoted attribute values under certain conditions.
-
-For example:
-
-```html
+4. Writing Attribute Values Without Quotation Marks
+-> we can write attribute values without quotation marks.
+-> HTML allows unquoted attribute values under certain conditions.
+Example 1:
 <input type=text>
-```
-
-Here, we have not used quotation marks around the value `text`.
-
-This is valid HTML because the value does not contain spaces or certain special characters.
-
-But let's look at another example.
-
-```html
+-> Here, we have not used quotation marks around the value `text`.
+-> This is valid HTML because the value does not contain spaces or certain special characters.
+Example 2:
 <p title=Welcome to HTML>
     Hello World
 </p>
-```
-
-Here, we intended to provide `Welcome to HTML` as the value of the title attribute.
-
-But because we did not use quotation marks, the browser treats `Welcome` as the title attribute value.
-
-The remaining words, `to` and `HTML`, are interpreted as separate attribute names without assigned values.
-
-This is not what we intended.
+-> Here, we intended to provide `Welcome to HTML` as the value of the title attribute.
+-> But because we did not use quotation marks, the browser treats `Welcome` as the title attribute value.
+-> The remaining words, `to` and `HTML`, are interpreted as separate attribute names without assigned values.
+-> This is not what we intended.
 
 The correct way is:
-
-```html
 <p title="Welcome to HTML">
     Hello World
 </p>
-```
+-> Now, the complete text `Welcome to HTML` is considered the value of the title attribute.
+-> So, whenever an attribute value contains spaces, we should enclose the complete value within quotation marks.
+-> As a best practice, always use quotation marks around attribute values.
 
-Now, the complete text `Welcome to HTML` is considered the value of the title attribute.
 
-So, whenever an attribute value contains spaces, we should enclose the complete value within quotation marks.
-
-As a best practice, always use quotation marks around attribute values.
-
-## 5. Multiple Attributes in an HTML Element
-
-Now, let's understand whether we can use multiple attributes in a single HTML element.
-
-Yes, we can use multiple attributes in the same opening tag.
-
-For example:
-
-```html
+5. Multiple Attributes in an HTML Element
+-> we can use multiple attributes in the same opening tag.
+Example 1:
 <input
     type="text"
     id="username"
     placeholder="Enter your name"
     required
 >
-```
-
-Here, we are using four attributes.
-
-Let's understand each one.
-
-The `type` attribute specifies the type of input field.
-
-The `id` attribute provides an identifier to the input element.
-
-The `placeholder` attribute displays a hint inside the input field.
-
-The `required` attribute indicates that the user must enter a value before submitting the form.
-
-So, a single HTML element can contain multiple attributes.
-
-We just need to separate each attribute with a space.
-
-Also, the order of attributes generally does not matter.
-
-For example:
-
-```html
+-> Here, we are using four attributes.
+-> The `type` attribute specifies the type of input field.
+-> The `id` attribute provides an identifier to the input element.
+-> The `placeholder` attribute displays a hint inside the input field.
+-> The `required` attribute indicates that the user must enter a value before submitting the form.
+-> So, a single HTML element can contain multiple attributes.
+-> We just need to separate each attribute with a space.
+-> Also, the order of attributes generally does not matter.
+Example 1:
 <input
     placeholder="Enter your name"
     id="username"
     type="text"
 >
-```
+-> This is also valid HTML.
 
-This is also valid HTML.
 
-## 6. Commonly Used HTML Attributes
-
-Now, let's look at some commonly used HTML attributes.
-
-**1. id**
-
-The id attribute provides a unique identifier to an HTML element.
-
-```html
+6. Commonly Used HTML Attributes
+-> Now, let's look at some commonly used HTML attributes.
+1. id
+-> The id attribute provides a unique identifier to an HTML element.
 <h1 id="mainHeading">Welcome</h1>
-```
 
-**2. class**
-
-The class attribute is used to assign one or more class names to an element.
-
-It is commonly used to apply CSS styles or select elements using JavaScript.
-
-```html
+2. class
+-> The class attribute is used to assign one or more class names to an element.
+-> It is commonly used to apply CSS styles or select elements using JavaScript.
 <p class="description">
     Learning HTML
 </p>
-```
 
-**3. style**
-
-The style attribute is used to apply inline CSS styles directly to an HTML element.
-
-```html
+3. style
+-> The style attribute is used to apply inline CSS styles directly to an HTML element.
 <p style="color: blue;">
     Hello World
 </p>
-```
+-> Here, the paragraph text appears blue.
 
-Here, the paragraph text appears blue.
-
-**4. title**
-
-The title attribute provides additional information, generally displayed as a tooltip.
-
-```html
+4. title
+-> The title attribute provides additional information, generally displayed as a tooltip.
 <button title="Click to submit">
     Submit
 </button>
-```
 
-**5. href**
-
-The href attribute specifies the destination of a link.
-
-```html
+5. href
+-> The href attribute specifies the destination of a link.
 <a href="https://www.google.com">
     Google
 </a>
-```
 
-**6. src**
-
-The src attribute specifies the location of an external resource, such as an image.
-
-```html
+6. src
+-> The src attribute specifies the location of an external resource, such as an image.
 <img src="cat.jpg" alt="Cute Cat">
-```
 
-**7. alt**
-
-The alt attribute provides alternative text for an image.
-
-```html
+7. alt
+-> The alt attribute provides alternative text for an image.
 <img src="logo.png" alt="Company Logo">
-```
 
 These are some of the commonly used HTML attributes.
+
+
+
+
 
 ## 7. Global Attributes and Element-Specific Attributes
 
