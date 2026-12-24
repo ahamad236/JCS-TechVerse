@@ -3,6 +3,7 @@
                   HTML Day 6: HTML Attributes in HTML
 
 
+
 1. HTML attributes introduction
 -> Attributes are used to provide additional information about an HTML element.
 -> They help us define the properties, behavior, or additional details of an element.
