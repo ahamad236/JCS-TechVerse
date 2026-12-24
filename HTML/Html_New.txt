@@ -12,6 +12,7 @@ Example1:
 <p id="firstParagraph">
     This is my first paragraph.
 </p>
+
 -> Here, we have a paragraph element.
 -> We are using an attribute called `id`.
 -> The attribute name is `id`, and its value is `firstParagraph`.
