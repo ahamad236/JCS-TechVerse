@@ -46,14 +46,12 @@ Chapter 5: Services and Dependency Injection
 	-> Pop Quiz!
 	-> Use a Service to Manage Favorite Movies
 
-
 Chapter 6: Angular Router
 	-> Basics of Routing
 	-> Access Control with the Router
 	-> Lazy Loading
 	-> Pop Quiz!
 	-> Use the Router to Display Movie Details
-		
 
 Chapter 7: RxJs Observables
 	-> Basics of RxJs
@@ -61,13 +59,11 @@ Chapter 7: RxJs Observables
 	-> Pop Quiz!
 	-> Use RxJs Observables to Display Data
 
-
 Chapter 8: Angular Forms
 	-> Basics of Angular Forms
 	-> Reactive and Template-Driven Forms
 	-> Pop Quiz!
 	-> Add Filters to our Movies App
-
 
 Chapter 9: Challenge roundup
 	-> Car Configurator: Model and Color
