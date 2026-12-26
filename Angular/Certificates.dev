@@ -6,7 +6,6 @@ Chapter 0: Start here
 	-> Welcome
 	-> What do I need?
 
-
 Chapter 1: Basics of Angular
 	-> What's the difference between Angular JS and Angular?
 	-> The Angular CLI
@@ -15,7 +14,6 @@ Chapter 1: Basics of Angular
 	-> Features of the framework
 	-> Angular Modules and Standalone
 	-> Pop Quiz!
-
 
 Chaper 2: Angular Components
 	-> Component Selector and Decorators
@@ -29,12 +27,10 @@ Chaper 2: Angular Components
 	-> Pop Quiz!
 	-> Display a List of Components
 
-
 Chapter 3: JavaScript and TypeScript
 	-> JavaScript 
 	-> TypeScript
 	-> Pop Quiz!
-
 
 Chapter 4: Directives and Pipes
 	-> Basics of directives and blocks
@@ -43,7 +39,6 @@ Chapter 4: Directives and Pipes
 	-> Pipes
 	-> Create Pipes to Improve Budget and Duration Formatting
 	-> Pop Quiz!
-
 
 Chapter 5: Services and Dependency Injection
 	-> Basics of Dependency Injection
